@@ -4,6 +4,8 @@
  */
 package fundamentosjava;
 
+import fundamentosjava.Singleton.system.Singleton;
+
 /**
  *
  * @author vijuk
@@ -15,6 +17,9 @@ public class FundamentosJava {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        Singleton singleton;
+                
+                
     }
     
 }
