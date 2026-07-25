@@ -1,0 +1,17 @@
+*.class
+
+bin/
+
+build/
+
+target/
+
+out/
+
+.idea/
+
+.vscode/
+
+*.iml
+
+.DS_Store
