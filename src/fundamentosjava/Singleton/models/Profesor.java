@@ -4,7 +4,7 @@
  */
 package fundamentosjava.Singleton.models;
 
-import fundamentosjava.interfaces.IActividad;
+import fundamentosjava.Singleton.interfaces.IActividad;
 
 /**
  *

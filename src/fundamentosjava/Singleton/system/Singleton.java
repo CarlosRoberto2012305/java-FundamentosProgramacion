@@ -6,7 +6,7 @@ package fundamentosjava.Singleton.system;
 
 import fundamentosjava.Singleton.models.Alumno;
 import fundamentosjava.Singleton.models.Profesor;
-import fundamentosjava.interfaces.IActividad;
+import fundamentosjava.Singleton.interfaces.IActividad;
 import java.util.ArrayList;
 import java.util.List;
 
