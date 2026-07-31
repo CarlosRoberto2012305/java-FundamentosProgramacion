@@ -4,11 +4,13 @@
  */
 package fundamentosjava.Singleton.models;
 
+import fundamentosjava.interfaces.IActividad;
+
 /**
  *
  * @author carlo
  */
-public class Profesor extends Persona {
+public class Profesor extends Persona implements IActividad{
 
     private String materia;
 
@@ -32,5 +34,10 @@ public class Profesor extends Persona {
     @Override
     public String toString(){
     return super.toString() +" Materia: "+materia;
+    }
+
+    @Override
+    public void realizarActividad() {
+        System.out.println("profesor esta trabajando");
     }
 }

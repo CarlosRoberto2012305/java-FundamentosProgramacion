@@ -3,12 +3,13 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
 package fundamentosjava.Singleton.models;
+import fundamentosjava.interfaces.IActividad;
 
 /**
  *
  * @author carlo
  */
-public class Alumno extends Persona {
+public class Alumno extends Persona implements IActividad{
 
     /*extende es el que inicia la herencia*/
     private String carrera;
@@ -37,7 +38,12 @@ public class Alumno extends Persona {
     }
     
     public String obtenerCarrera(){
-        return "alumno de la carrera" + carrera;
+        return "alumno de la carrera de " + carrera;
+    }
+
+    @Override
+    public void realizarActividad() {
+        System.out.println("Esta estudiando");
     }
 
 }
