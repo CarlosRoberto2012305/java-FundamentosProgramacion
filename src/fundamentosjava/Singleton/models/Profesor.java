@@ -9,6 +9,15 @@ package fundamentosjava.Singleton.models;
  * @author carlo
  */
 public class Profesor extends Persona {
-    public String Materia;
-    
+
+    private String materia;
+
+    public Profesor() {
+        super();
+    }
+
+    public Profesor(String nombres, String apellidos, Integer edad, String materia) {
+        super(nombres, apellidos, edad);
+        this.materia = materia;
+    }
 }

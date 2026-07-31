@@ -5,7 +5,7 @@
 package fundamentosjava.Singleton.system;
 
 import fundamentosjava.Singleton.models.Alumno;
-import fundamentosjava.Singleton.models.Persona;
+
 
 /**
  *
@@ -14,13 +14,10 @@ import fundamentosjava.Singleton.models.Persona;
 public class Singleton {
     public static void main (String[] args){
         Alumno alumno1 = new Alumno();
-        alumno1.nombres="Carlos";
-        alumno1.apellidos="Franco";
-        alumno1.edad = 28;
-        alumno1.carrera= "Informatica";
-        /*Persona persona = new Persona();
-        persona.nombres="carlos";
-        persona.apellidos="Franco";
-        persona.edad = 28;*/
+        alumno1.setNombres("Carlos");
+        alumno1.setApellidos("Franco");
+        alumno1.setEdad(28);
+        alumno1.setCarrera("Sistemas");
+        System.out.println(alumno1);
     }
 }

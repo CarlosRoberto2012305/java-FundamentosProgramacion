@@ -8,9 +8,32 @@ package fundamentosjava.Singleton.models;
  *
  * @author carlo
  */
-public class Alumno extends Persona{  /*extende es el que inicia la herencia*/
-    public String carrera;
-    
-    public Alumno(){}
-    
+public class Alumno extends Persona {
+
+    /*extende es el que inicia la herencia*/
+    private String carrera;
+
+    public Alumno() {
+        super();
+    }
+
+    public Alumno(String nombres, String apellidos, Integer edad, String carrera) {
+        super(nombres, apellidos, edad);
+        this.carrera = carrera;
+    }
+
+    public String getCarrera() {
+        return carrera;
+    }
+
+    public void setCarrera(String carrera) {
+        this.carrera = carrera;
+    }
+
+    @Override
+    /*para que no se imprima el espacio de memoria (hash)y se comporte de otra manera*/
+    public String toString() {
+        return super.toString() + " Carrera: " + carrera;
+    }
+
 }
