@@ -18,6 +18,6 @@ public class Singleton {
         alumno1.setApellidos("Franco");
         alumno1.setEdad(28);
         alumno1.setCarrera("Sistemas");
-        System.out.println(alumno1);
+        System.out.println(alumno1.obtenerCarrera());
     }
 }

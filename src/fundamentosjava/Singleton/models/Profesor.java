@@ -20,4 +20,17 @@ public class Profesor extends Persona {
         super(nombres, apellidos, edad);
         this.materia = materia;
     }
+
+    public String getMateria() {
+        return materia;
+    }
+
+    public void setMateria(String materia) {
+        this.materia = materia;
+    }
+    
+    @Override
+    public String toString(){
+    return super.toString() +" Materia: "+materia;
+    }
 }

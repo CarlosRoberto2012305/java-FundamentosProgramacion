@@ -35,5 +35,9 @@ public class Alumno extends Persona {
     public String toString() {
         return super.toString() + " Carrera: " + carrera;
     }
+    
+    public String obtenerCarrera(){
+        return "alumno de la carrera" + carrera;
+    }
 
 }

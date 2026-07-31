@@ -8,8 +8,9 @@ package fundamentosjava.Singleton.models;
  *
  * @author carlo
  */
-public class Persona {
+public abstract class Persona {
 
+    /*abstract no permite crear un objeto generico*/
     private String nombres;
     private String apellidos;
     private Integer edad;
@@ -48,7 +49,8 @@ public class Persona {
     }
 
     @Override
-    public String toString(){
-    return "Nombres: "+ nombres +" Apellidos: "+ apellidos +" Edad: " + edad;
+    /*de bash a texto legible*/
+    public String toString() {
+        return "Nombres: " + nombres + " Apellidos: " + apellidos + " Edad: " + edad;
     }
 }
