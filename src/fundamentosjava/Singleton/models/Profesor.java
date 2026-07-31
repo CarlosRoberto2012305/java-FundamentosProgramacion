@@ -4,11 +4,40 @@
  */
 package fundamentosjava.Singleton.models;
 
+import fundamentosjava.interfaces.IActividad;
+
 /**
  *
  * @author carlo
  */
-public class Profesor extends Persona {
-    public String Materia;
+public class Profesor extends Persona implements IActividad{
+
+    private String materia;
+
+    public Profesor() {
+        super();
+    }
+
+    public Profesor(String nombres, String apellidos, Integer edad, String materia) {
+        super(nombres, apellidos, edad);
+        this.materia = materia;
+    }
+
+    public String getMateria() {
+        return materia;
+    }
+
+    public void setMateria(String materia) {
+        this.materia = materia;
+    }
     
+    @Override
+    public String toString(){
+    return super.toString() +" Materia: "+materia;
+    }
+
+    @Override
+    public void realizarActividad() {
+        System.out.println("profesor esta trabajando");
+    }
 }
