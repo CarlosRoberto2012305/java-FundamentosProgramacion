@@ -4,10 +4,31 @@
  */
 package fundamentosjava.Singleton.views;
 
+import fundamentosjava.Singleton.models.Alumno;
+import java.util.Scanner;
+
 /**
  *
  * @author carlo
  */
 public class PersonasView {
+    Scanner leer = new Scanner(System.in);
+    Alumno alumno = new Alumno();
+    
+    public PersonasView(){
+    }
+    
+    public Alumno crearAlumno(){
+        System.out.println("Ingrese los datos solicitados");
+        System.out.println("Ingrese nombres");
+        alumno.setNombres(leer.nextLine());
+        System.out.println("ingrese apellidos");
+        alumno.setApellidos(leer.nextLine());
+        System.out.println("ingrese edad");
+        alumno.setEdad(leer.nextInt());
+        System.out.println("ingrese la carrera");
+        alumno.setCarrera(leer.nextLine());
+    return alumno;
+    }
     
 }
