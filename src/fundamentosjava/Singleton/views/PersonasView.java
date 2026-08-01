@@ -12,8 +12,8 @@ import java.util.Scanner;
  * @author carlo
  */
 public class PersonasView {
-    Scanner leer = new Scanner(System.in);
-    Alumno alumno = new Alumno();
+    private Scanner leer = new Scanner(System.in);
+    private Alumno alumno = new Alumno();
     
     public PersonasView(){
     }
